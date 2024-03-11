@@ -15,14 +15,22 @@ professor provided to complete my workshops and assignments.
 
 namespace seneca {
 const int MAX_TEXT = 1000;
+
+//    class Selection{
+//        
+//    };
+
     class Menu {
         char m_text[MAX_TEXT];
         int m_numOptions;
         int m_numTabs;
+    public:
         Menu();
         Menu(const char* menuContent, int numberOfTabs = 0);
-        ~Menu();
-        int getNumOptions(const char* menuContent);
+        virtual ~Menu();
+        void operator=(const Menu& m) const;
+        std::ostream& display(std::ostream& os = std::cout) const;
+        int& operator>>(int& Selection);
         
         
     };

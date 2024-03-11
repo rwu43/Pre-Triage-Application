@@ -20,22 +20,25 @@ namespace seneca {
         int m_minute;
         int m_timePassed;
         int m_waitTimeAve;
+    public:
         Time();
-        Time(unsigned int min = 0u);
-        ~Time();
+        // min = 0u
+        Time(unsigned int);
+        virtual ~Time();
         Time& reset();
         ostream& displayTime(ostream& ostr = cout) const;
         istream& readTime(istream& istr = cin);
         int getTimePassed(int timeStart, int timeEnd);
         int getWaitTimeAve();
         operator unsigned int()const;
-        Time& operator*=(int val);
-        Time& operator-=(const Time& D);
-        Time& operator-(const Time& T)const;
-        Time& operator<<(const Time&);
-        Time& operator>>(const Time&);
+        Time& operator*=(int);
+        Time& operator-=(const Time&);
+        Time operator-(const Time& T)const;
+        void operator<<(const Time&);
+        void operator>>(const Time&);
     };
 
+    void operator>>(istream&, const Time&);
 }
 
 #endif // !SENECA_TIME_H

@@ -31,7 +31,6 @@
 		B4E3F6382B9F979C002B2A78 /* Time.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Time.h; sourceTree = "<group>"; };
 		B4E3F6392B9F979C002B2A78 /* Utils.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Utils.h; sourceTree = "<group>"; };
 		B4E3F63A2B9F979D002B2A78 /* Menu.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Menu.h; sourceTree = "<group>"; };
-		B4E3F63B2B9F979D002B2A78 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		B4E3F63C2B9F979D002B2A78 /* Menu.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Menu.cpp; sourceTree = "<group>"; };
 		B4E3F63D2B9F979D002B2A78 /* Utils.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Utils.cpp; sourceTree = "<group>"; };
 		B4E3F63E2B9F979D002B2A78 /* Time.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Time.cpp; sourceTree = "<group>"; };
@@ -70,7 +69,6 @@
 				B4E3F6312B9F9701002B2A78 /* main.cpp */,
 				B4E3F63C2B9F979D002B2A78 /* Menu.cpp */,
 				B4E3F63A2B9F979D002B2A78 /* Menu.h */,
-				B4E3F63B2B9F979D002B2A78 /* README.md */,
 				B4E3F63E2B9F979D002B2A78 /* Time.cpp */,
 				B4E3F6382B9F979C002B2A78 /* Time.h */,
 				B4E3F63D2B9F979D002B2A78 /* Utils.cpp */,
